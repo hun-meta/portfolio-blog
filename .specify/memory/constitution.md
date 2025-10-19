@@ -1,50 +1,88 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: 1.0.0 → 1.1.0 (MINOR - added new principles)
+Modified principles: None (all new)
+Added sections:
+  - Single Responsibility Principle
+  - Self-Documenting Code
+  - Test-Driven Core Logic
+  - Coverage Standards
+  - User Experience Excellence
+Removed sections: None
+Templates requiring updates:
+  ✅ plan-template.md (Constitution Check section updated)
+  ✅ spec-template.md (already supports quality principles)
+  ✅ tasks-template.md (already supports testing tasks)
+Follow-up TODOs: None
+-->
+
+# Portfolio Blog Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Single Responsibility Principle
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+Every component, function, and module MUST have exactly one reason to change and one well-defined responsibility. Code organization MUST reflect clear separation of concerns with cohesive functionality grouped together and unrelated concerns separated into distinct units.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+**Rationale**: Single responsibility enables maintainable, testable, and understandable code that can evolve independently without unexpected side effects.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### II. Self-Documenting Code
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+Code MUST be written with clear, descriptive naming that eliminates the need for explanatory comments. Variable names, function names, and class names MUST clearly express their purpose and behavior. Comments are ONLY permitted for complex business logic explanations or API documentation, NEVER for basic code clarification.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+**Rationale**: Self-documenting code reduces maintenance burden and ensures the source of truth is the code itself, not potentially outdated comments.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### III. Test-Driven Core Logic
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+All core business logic, algorithms, and critical functionality MUST be implemented with test-driven development. Tests MUST be written BEFORE implementation and MUST fail initially. Core logic includes: data transformations, business rules, authentication/authorization, and any computation that affects user data or system state.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+**Rationale**: Test-driven development ensures correct behavior, provides living documentation, and enables safe refactoring of critical functionality.
+
+### IV. Coverage Standards
+
+Project MUST maintain minimum 70% code coverage across all core modules. Coverage metrics MUST be tracked and reported in continuous integration. Critical paths and user-facing features MUST target 90%+ coverage. Coverage reports MUST exclude auto-generated code, configuration files, and simple getter/setter methods.
+
+**Rationale**: High coverage ensures reliability, enables confident refactoring, and provides regression protection for production deployments.
+
+### V. User Experience Excellence
+
+All user interfaces MUST be intuitive, modern, and follow established design patterns. Interfaces MUST provide clear feedback, consistent interactions, and accessible design. User flows MUST be tested and optimized for clarity and efficiency. Design MUST be responsive and work across intended devices and screen sizes.
+
+**Rationale**: Excellent user experience drives adoption, reduces support burden, and ensures the application delivers value effectively to its users.
+
+## Development Standards
+
+### Code Quality
+
+- **SOLID Principles**: All code must follow Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion principles
+- **DRY**: No duplicate code or logic - abstract common functionality into reusable components
+- **KISS**: Favor simple solutions over complex ones - complexity must be justified and documented
+- **Readability**: Code structure and naming must make intent immediately clear to any developer familiar with the domain
+
+### Testing Requirements
+
+- **Unit Tests**: All pure functions and business logic must have comprehensive unit tests
+- **Integration Tests**: All user workflows and API endpoints must have integration tests
+- **Contract Tests**: All external interfaces must have contract tests ensuring compatibility
+- **Test Organization**: Tests must be organized in parallel structure to source code with clear naming conventions
+
+### Performance Standards
+
+- **Response Time**: All user-facing operations must complete within 200ms under normal load
+- **Load Time**: Initial page load must complete within 3 seconds on 3G connections
+- **Bundle Size**: JavaScript bundles must not exceed 500KB initially, 2MB total
+- **Memory Usage**: Application must not exceed 100MB memory on mobile devices
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices and guidelines. Amendments require:
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+1. **Proposal**: Written amendment proposal with rationale and impact assessment
+2. **Review**: Team review and discussion period of at least 5 business days
+3. **Approval**: Majority approval from all active developers on the project
+4. **Documentation**: Update to this document with version increment and change log
+5. **Migration**: Plan for existing code compliance, if applicable
+
+All pull requests and code reviews must verify compliance with current constitution principles. Any deviation from constitution rules must be explicitly justified in code review comments and approved by project maintainers.
+
+**Version**: 1.1.0 | **Ratified**: 2025-10-18 | **Last Amended**: 2025-10-18

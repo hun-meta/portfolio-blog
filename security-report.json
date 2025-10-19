@@ -1,0 +1,323 @@
+{
+  "timestamp": "2025-10-19T07:41:43.086Z",
+  "stats": {
+    "filesScanned": 164,
+    "vulnerabilitiesFound": 43,
+    "highRisk": 8,
+    "mediumRisk": 10,
+    "lowRisk": 25
+  },
+  "vulnerabilities": [
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/components/ai/ChatMessage.tsx",
+      "line": 165,
+      "risk": "high",
+      "message": "Use of dangerouslySetInnerHTML",
+      "type": "xss"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/components/comments/CommentItem.tsx",
+      "line": 144,
+      "risk": "high",
+      "message": "Use of dangerouslySetInnerHTML",
+      "type": "xss"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/security-scan.js",
+      "line": 64,
+      "risk": "high",
+      "message": "Possible SQL injection in SELECT statement",
+      "type": "sql_injection"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/security-scan.js",
+      "line": 82,
+      "risk": "high",
+      "message": "Use of dangerouslySetInnerHTML",
+      "type": "xss"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/security-scan.js",
+      "line": 64,
+      "risk": "high",
+      "message": "Possible SQL injection in SELECT statement",
+      "type": "sql_injection"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/security-scan.js",
+      "line": 82,
+      "risk": "high",
+      "message": "Use of dangerouslySetInnerHTML",
+      "type": "xss"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/components/ai/ChatMessage.tsx",
+      "line": 165,
+      "risk": "high",
+      "message": "Use of dangerouslySetInnerHTML",
+      "type": "xss"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/components/comments/CommentItem.tsx",
+      "line": 144,
+      "risk": "high",
+      "message": "Use of dangerouslySetInnerHTML",
+      "type": "xss"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/analyze-performance.js",
+      "line": 20,
+      "risk": "medium",
+      "message": "Synchronous file system operation",
+      "type": "node_security"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/migrate.ts",
+      "line": 26,
+      "risk": "medium",
+      "message": "Synchronous file system operation",
+      "type": "node_security"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/security-scan.js",
+      "line": 84,
+      "risk": "medium",
+      "message": "Use of document.write",
+      "type": "xss"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/security-scan.js",
+      "line": 145,
+      "risk": "medium",
+      "message": "Debugger statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/security-scan.js",
+      "line": 20,
+      "risk": "medium",
+      "message": "Synchronous file system operation",
+      "type": "node_security"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/analyze-performance.js",
+      "line": 20,
+      "risk": "medium",
+      "message": "Synchronous file system operation",
+      "type": "node_security"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/migrate.ts",
+      "line": 26,
+      "risk": "medium",
+      "message": "Synchronous file system operation",
+      "type": "node_security"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/security-scan.js",
+      "line": 84,
+      "risk": "medium",
+      "message": "Use of document.write",
+      "type": "xss"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/security-scan.js",
+      "line": 145,
+      "risk": "medium",
+      "message": "Debugger statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/security-scan.js",
+      "line": 20,
+      "risk": "medium",
+      "message": "Synchronous file system operation",
+      "type": "node_security"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/auth.ts",
+      "line": 80,
+      "risk": "low",
+      "message": "Development environment check",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/config.ts",
+      "line": 16,
+      "risk": "low",
+      "message": "Development environment check",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/db.ts",
+      "line": 101,
+      "risk": "low",
+      "message": "Console.log statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/db.ts",
+      "line": 21,
+      "risk": "low",
+      "message": "Development environment check",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/logger.ts",
+      "line": 88,
+      "risk": "low",
+      "message": "Console.log statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/logger.ts",
+      "line": 74,
+      "risk": "low",
+      "message": "Console.debug statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/logger.ts",
+      "line": 16,
+      "risk": "low",
+      "message": "Development environment check",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/storage.ts",
+      "line": 25,
+      "risk": "low",
+      "message": "Development environment check",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/analyze-performance.js",
+      "line": 195,
+      "risk": "low",
+      "message": "Console.log statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/migrate.ts",
+      "line": 13,
+      "risk": "low",
+      "message": "Console.log statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/security-scan.js",
+      "line": 263,
+      "risk": "low",
+      "message": "Console.log statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/seed.ts",
+      "line": 12,
+      "risk": "low",
+      "message": "Console.log statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/analyze-performance.js",
+      "line": 195,
+      "risk": "low",
+      "message": "Console.log statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/migrate.ts",
+      "line": 13,
+      "risk": "low",
+      "message": "Console.log statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/security-scan.js",
+      "line": 263,
+      "risk": "low",
+      "message": "Console.log statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/scripts/seed.ts",
+      "line": 12,
+      "risk": "low",
+      "message": "Console.log statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/auth.ts",
+      "line": 80,
+      "risk": "low",
+      "message": "Development environment check",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/config.ts",
+      "line": 16,
+      "risk": "low",
+      "message": "Development environment check",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/db.ts",
+      "line": 101,
+      "risk": "low",
+      "message": "Console.log statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/db.ts",
+      "line": 21,
+      "risk": "low",
+      "message": "Development environment check",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/logger.ts",
+      "line": 88,
+      "risk": "low",
+      "message": "Console.log statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/logger.ts",
+      "line": 74,
+      "risk": "low",
+      "message": "Console.debug statement found",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/logger.ts",
+      "line": 16,
+      "risk": "low",
+      "message": "Development environment check",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/src/lib/storage.ts",
+      "line": 25,
+      "risk": "low",
+      "message": "Development environment check",
+      "type": "debug_code"
+    },
+    {
+      "file": "/Users/hun/workspace/speckit/portfolio_blog/tests/unit/components/ai.test.tsx",
+      "line": 252,
+      "risk": "low",
+      "message": "Console.log statement found",
+      "type": "debug_code"
+    }
+  ],
+  "summary": {
+    "critical": true,
+    "totalIssues": 43,
+    "recommendations": [
+      "Address high-risk vulnerabilities immediately",
+      "Review and fix medium-risk issues before production",
+      "Use parameterized queries to prevent SQL injection",
+      "Implement proper input sanitization and CSP headers"
+    ]
+  }
+}

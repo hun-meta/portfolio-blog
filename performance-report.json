@@ -1,0 +1,150 @@
+{
+  "timestamp": "2025-10-19T07:40:00.280Z",
+  "summary": {
+    "totalDependencies": 22,
+    "sourceFiles": 63,
+    "sourceSize": "405.01 KB",
+    "imageCount": 0,
+    "imageSize": "0 Bytes",
+    "routeCount": 26
+  },
+  "details": {
+    "bundleSize": {},
+    "dependencies": {
+      "total": 22,
+      "devDependencies": 15,
+      "size": 1631,
+      "averageSize": 567
+    },
+    "components": {
+      ".tsx": {
+        "count": 26,
+        "size": 224900
+      },
+      ".ts": {
+        "count": 36,
+        "size": 184421
+      },
+      ".css": {
+        "count": 1,
+        "size": 5413
+      },
+      "total": {
+        "size": 414734,
+        "count": 63
+      }
+    },
+    "images": {
+      "total": 0,
+      "totalSize": 0
+    },
+    "routes": [
+      "/admin/comments",
+      "/admin",
+      "/admin/projects/[id]/chat",
+      "/admin/projects",
+      {
+        "path": "/api/admin/comments/[id]/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/admin/comments/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/admin/stats/projects/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/auth/admin/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/auth/session/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/chat/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/comments/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/health/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/media/[id]/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/projects/[id]/media/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/projects/[id]/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/projects/reorder/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/projects/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/public/chat/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/public/chat/suggested-questions/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/public/projects/[id]/related/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/public/projects/[id]/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/public/projects/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/public/projects/search/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      {
+        "path": "/api/public/projects/slug/[slug]/api",
+        "type": "api",
+        "file": "route.ts"
+      },
+      "/",
+      "/projects/[slug]"
+    ]
+  }
+}

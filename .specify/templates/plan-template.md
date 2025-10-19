@@ -31,7 +31,23 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+### Required Compliance Gates
+
+- **Single Responsibility**: Each component must have exactly one well-defined responsibility
+- **Self-Documenting Code**: Clear naming eliminates need for explanatory comments
+- **Test-Driven Core Logic**: Tests written before implementation for critical functionality
+- **Coverage Standards**: Minimum 70% code coverage, 90%+ for critical paths
+- **User Experience Excellence**: Intuitive, modern, responsive interface design
+
+### Complexity Justification Required If
+
+- Components violate single responsibility principle
+- Comments are needed for basic code clarification
+- Core logic lacks comprehensive test coverage
+- Coverage below 70% threshold
+- Interface design lacks modern UX patterns
+
+*Document any required deviations in Complexity Tracking section below*
 
 ## Project Structure
 
